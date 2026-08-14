@@ -1,0 +1,273 @@
+{
+  "frames": [
+    {
+      "frame_id": "frame_001",
+      "video_path": "frames/frame_001.png",
+      "lidar_path": "lidar/frame_001.npy",
+      "timestamp": 1000.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 120,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            120,
+            140,
+            220,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_002",
+      "video_path": "frames/frame_002.png",
+      "lidar_path": "lidar/frame_002.npy",
+      "timestamp": 1000.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 129,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "pedestrian",
+          "bbox": [
+            300,
+            160,
+            330,
+            230
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_003",
+      "video_path": "frames/frame_003.png",
+      "lidar_path": "lidar/frame_003.npy",
+      "timestamp": 1001.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 156,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            60,
+            150,
+            160,
+            210
+          ]
+        },
+        {
+          "class": "cyclist",
+          "bbox": [
+            260,
+            170,
+            300,
+            220
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_004",
+      "video_path": "frames/frame_004.png",
+      "lidar_path": "lidar/frame_004.npy",
+      "timestamp": 1001.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 104,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "cyclist",
+          "bbox": [
+            200,
+            165,
+            235,
+            215
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_005",
+      "video_path": "frames/frame_005.png",
+      "lidar_path": "lidar/frame_005.npy",
+      "timestamp": 1002.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 168,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            30,
+            145,
+            130,
+            205
+          ]
+        },
+        {
+          "class": "pedestrian",
+          "bbox": [
+            370,
+            150,
+            400,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_006",
+      "video_path": "frames/frame_006.png",
+      "lidar_path": "lidar/frame_006.npy",
+      "timestamp": 1002.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 100,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            150,
+            140,
+            260,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_007",
+      "video_path": "frames/frame_007.png",
+      "lidar_path": "lidar/frame_007.npy",
+      "timestamp": 1003.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 66,
+      "injected_failure": "ambiguous",
+      "true_objects": [
+        {
+          "class": "pedestrian",
+          "bbox": [
+            210,
+            160,
+            250,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_008",
+      "video_path": "frames/frame_008.png",
+      "lidar_path": "lidar/frame_008.npy",
+      "timestamp": 1003.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 0,
+      "injected_failure": "corrupted",
+      "true_objects": []
+    },
+    {
+      "frame_id": "frame_009",
+      "video_path": "frames/frame_009.png",
+      "lidar_path": "lidar/frame_009.npy",
+      "timestamp": 1004.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 106,
+      "injected_failure": "duplicate",
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            140,
+            150,
+            230,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_010",
+      "video_path": "frames/frame_010.png",
+      "lidar_path": "lidar/frame_010.npy",
+      "timestamp": 1004.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 107,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "pedestrian",
+          "bbox": [
+            100,
+            155,
+            130,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_011",
+      "video_path": "frames/frame_011.png",
+      "lidar_path": "lidar/frame_011.npy",
+      "timestamp": 1005.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 182,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            250,
+            145,
+            360,
+            205
+          ]
+        },
+        {
+          "class": "cyclist",
+          "bbox": [
+            60,
+            170,
+            95,
+            220
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "frame_012",
+      "video_path": "frames/frame_012.png",
+      "lidar_path": "lidar/frame_012.npy",
+      "timestamp": 1005.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 106,
+      "injected_failure": null,
+      "true_objects": [
+        {
+          "class": "car",
+          "bbox": [
+            180,
+            150,
+            280,
+            210
+          ]
+        }
+      ]
+    }
+  ]
+}

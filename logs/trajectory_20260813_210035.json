@@ -1,0 +1,951 @@
+[
+  {
+    "type": "tool_call",
+    "reasoning": "I'll start by loading the first frame.",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_001"
+    },
+    "result": {
+      "frame_id": "frame_001",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_001.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_001.npy",
+      "timestamp": 1000.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 120
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 0,
+    "ts": 1786669237.8880372
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "Loaded. Running the detector.",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_001"
+    },
+    "result": {
+      "frame_id": "frame_001",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            120.0,
+            140.0,
+            221.0,
+            201.0
+          ],
+          "confidence": 0.816
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 1,
+    "ts": 1786669239.403507
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "Clear single detection at 0.82 confidence.",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_001",
+      "detection": {
+        "class": "car",
+        "bbox": [
+          120.0,
+          140.0,
+          221.0,
+          201.0
+        ],
+        "confidence": 0.816
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_001",
+      "annotation_id": "ann_c2fa5ab6"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 2,
+    "ts": 1786669241.738755
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_002"
+    },
+    "result": {
+      "frame_id": "frame_002",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_002.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_002.npy",
+      "timestamp": 1000.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 129
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 3,
+    "ts": 1786669242.8544152
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_002"
+    },
+    "result": {
+      "frame_id": "frame_002",
+      "detections": [
+        {
+          "class": "pedestrian",
+          "bbox": [
+            300.0,
+            160.0,
+            331.0,
+            231.0
+          ],
+          "confidence": 0.863
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 4,
+    "ts": 1786669244.290665
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_002",
+      "detection": {
+        "class": "pedestrian",
+        "bbox": [
+          300.0,
+          160.0,
+          331.0,
+          231.0
+        ],
+        "confidence": 0.863
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_002",
+      "annotation_id": "ann_03795888"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 5,
+    "ts": 1786669245.95218
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_003"
+    },
+    "result": {
+      "frame_id": "frame_003",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_003.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_003.npy",
+      "timestamp": 1001.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 156
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 6,
+    "ts": 1786669247.266065
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_003"
+    },
+    "result": {
+      "frame_id": "frame_003",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            60.0,
+            150.0,
+            161.0,
+            211.0
+          ],
+          "confidence": 0.816
+        },
+        {
+          "class": "cyclist",
+          "bbox": [
+            260.0,
+            170.0,
+            301.0,
+            221.0
+          ],
+          "confidence": 0.834
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 7,
+    "ts": 1786669248.4837801
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "Two detections; pick the most confident (cyclist, 0.834).",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_003",
+      "detection": {
+        "class": "cyclist",
+        "bbox": [
+          260.0,
+          170.0,
+          301.0,
+          221.0
+        ],
+        "confidence": 0.834
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_003",
+      "annotation_id": "ann_37f2d17d"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 8,
+    "ts": 1786669250.584345
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_004"
+    },
+    "result": {
+      "frame_id": "frame_004",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_004.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_004.npy",
+      "timestamp": 1001.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 104
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 9,
+    "ts": 1786669251.652454
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_004"
+    },
+    "result": {
+      "frame_id": "frame_004",
+      "detections": [
+        {
+          "class": "cyclist",
+          "bbox": [
+            200.0,
+            165.0,
+            236.0,
+            216.0
+          ],
+          "confidence": 0.844
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 10,
+    "ts": 1786669252.841263
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_004",
+      "detection": {
+        "class": "cyclist",
+        "bbox": [
+          200.0,
+          165.0,
+          236.0,
+          216.0
+        ],
+        "confidence": 0.844
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_004",
+      "annotation_id": "ann_3981058a"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 11,
+    "ts": 1786669254.627004
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_005"
+    },
+    "result": {
+      "frame_id": "frame_005",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_005.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_005.npy",
+      "timestamp": 1002.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 168
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 12,
+    "ts": 1786669255.696237
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_005"
+    },
+    "result": {
+      "frame_id": "frame_005",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            30.0,
+            145.0,
+            131.0,
+            206.0
+          ],
+          "confidence": 0.811
+        },
+        {
+          "class": "pedestrian",
+          "bbox": [
+            370.0,
+            150.0,
+            401.0,
+            226.0
+          ],
+          "confidence": 0.85
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 13,
+    "ts": 1786669256.8747149
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_005",
+      "detection": {
+        "class": "pedestrian",
+        "bbox": [
+          370.0,
+          150.0,
+          401.0,
+          226.0
+        ],
+        "confidence": 0.85
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_005",
+      "annotation_id": "ann_151a790d"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 14,
+    "ts": 1786669259.025404
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_006"
+    },
+    "result": {
+      "frame_id": "frame_006",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_006.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_006.npy",
+      "timestamp": 1002.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 100
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 15,
+    "ts": 1786669260.075629
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_006"
+    },
+    "result": {
+      "frame_id": "frame_006",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            150.0,
+            140.0,
+            261.0,
+            206.0
+          ],
+          "confidence": 0.807
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 16,
+    "ts": 1786669261.232952
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_006",
+      "detection": {
+        "class": "car",
+        "bbox": [
+          150.0,
+          140.0,
+          261.0,
+          206.0
+        ],
+        "confidence": 0.807
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_006",
+      "annotation_id": "ann_b2ade813"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 17,
+    "ts": 1786669262.9358761
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_007"
+    },
+    "result": {
+      "frame_id": "frame_007",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_007.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_007.npy",
+      "timestamp": 1003.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 66
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 18,
+    "ts": 1786669264.1044521
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_007"
+    },
+    "result": {
+      "frame_id": "frame_007",
+      "detections": [
+        {
+          "class": "pedestrian",
+          "bbox": [
+            205.0,
+            156.0,
+            252.0,
+            213.0
+          ],
+          "confidence": 0.39
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 19,
+    "ts": 1786669265.392385
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "Confidence 0.39 is too low to commit.",
+    "tool_name": "request_human_review",
+    "tool_input": {
+      "frame_id": "frame_007",
+      "reason": "Only detection is a pedestrian at 0.39 confidence, below the 0.6 threshold; sparse LiDAR (66 points) too."
+    },
+    "result": {
+      "status": "flagged",
+      "frame_id": "frame_007",
+      "reason": "Only detection is a pedestrian at 0.39 confidence, below the 0.6 threshold; sparse LiDAR (66 points) too."
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 20,
+    "ts": 1786669267.453421
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_008"
+    },
+    "result": {
+      "status": "flagged",
+      "frame_id": "frame_008",
+      "reason": "tool 'load_frame' failed twice for frame_008 (first: frame frame_008 is corrupted or missing on disk (/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_008.png); second: frame frame_008 is corrupted or missing on disk (/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_008.png))"
+    },
+    "is_error": true,
+    "retried": true,
+    "escalated": true,
+    "escalation_reason": "tool 'load_frame' failed twice for frame_008 (first: frame frame_008 is corrupted or missing on disk (/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_008.png); second: frame frame_008 is corrupted or missing on disk (/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_008.png))",
+    "step": 21,
+    "ts": 1786669268.576042
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "frame_008 was auto-escalated; moving on.",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_009"
+    },
+    "result": {
+      "frame_id": "frame_009",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_009.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_009.npy",
+      "timestamp": 1004.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 106
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 22,
+    "ts": 1786669269.9694688
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_009"
+    },
+    "result": {
+      "frame_id": "frame_009",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            140.0,
+            150.0,
+            231.0,
+            211.0
+          ],
+          "confidence": 0.811
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 23,
+    "ts": 1786669271.150212
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_009",
+      "detection": {
+        "class": "car",
+        "bbox": [
+          140.0,
+          150.0,
+          231.0,
+          211.0
+        ],
+        "confidence": 0.811
+      }
+    },
+    "result": {
+      "status": "flagged",
+      "frame_id": "frame_009",
+      "reason": "tool 'propose_annotation' failed twice for frame_009 (first: duplicate_annotation: frame frame_009 was already annotated in a prior run -- refusing to overwrite; second: duplicate_annotation: frame frame_009 was already annotated in a prior run -- refusing to overwrite)"
+    },
+    "is_error": true,
+    "retried": true,
+    "escalated": true,
+    "escalation_reason": "tool 'propose_annotation' failed twice for frame_009 (first: duplicate_annotation: frame frame_009 was already annotated in a prior run -- refusing to overwrite; second: duplicate_annotation: frame frame_009 was already annotated in a prior run -- refusing to overwrite)",
+    "step": 24,
+    "ts": 1786669272.897155
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "Auto-escalated; continuing.",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_010"
+    },
+    "result": {
+      "frame_id": "frame_010",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_010.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_010.npy",
+      "timestamp": 1004.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 107
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 25,
+    "ts": 1786669274.273261
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_010"
+    },
+    "result": {
+      "frame_id": "frame_010",
+      "detections": [
+        {
+          "class": "pedestrian",
+          "bbox": [
+            100.0,
+            155.0,
+            131.0,
+            226.0
+          ],
+          "confidence": 0.837
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 26,
+    "ts": 1786669275.534917
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_010",
+      "detection": {
+        "class": "pedestrian",
+        "bbox": [
+          100.0,
+          155.0,
+          131.0,
+          226.0
+        ],
+        "confidence": 0.837
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_010",
+      "annotation_id": "ann_66ae69ab"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 27,
+    "ts": 1786669277.310723
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_011"
+    },
+    "result": {
+      "frame_id": "frame_011",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_011.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_011.npy",
+      "timestamp": 1005.0,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 182
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 28,
+    "ts": 1786669278.401133
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_011"
+    },
+    "result": {
+      "frame_id": "frame_011",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            250.0,
+            145.0,
+            361.0,
+            206.0
+          ],
+          "confidence": 0.814
+        },
+        {
+          "class": "cyclist",
+          "bbox": [
+            60.0,
+            170.0,
+            96.0,
+            221.0
+          ],
+          "confidence": 0.867
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 29,
+    "ts": 1786669279.516371
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_011",
+      "detection": {
+        "class": "cyclist",
+        "bbox": [
+          60.0,
+          170.0,
+          96.0,
+          221.0
+        ],
+        "confidence": 0.867
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_011",
+      "annotation_id": "ann_8a48b476"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 30,
+    "ts": 1786669281.7970119
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "load_frame",
+    "tool_input": {
+      "frame_id": "frame_012"
+    },
+    "result": {
+      "frame_id": "frame_012",
+      "video_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/frames/frame_012.png",
+      "lidar_path": "/Users/rushikesh/Projects/scene-annotation-agent/data/lidar/frame_012.npy",
+      "timestamp": 1005.5,
+      "width": 480,
+      "height": 320,
+      "lidar_point_count": 106
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 31,
+    "ts": 1786669284.4749272
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "run_detector",
+    "tool_input": {
+      "frame_id": "frame_012"
+    },
+    "result": {
+      "frame_id": "frame_012",
+      "detections": [
+        {
+          "class": "car",
+          "bbox": [
+            180.0,
+            150.0,
+            281.0,
+            211.0
+          ],
+          "confidence": 0.81
+        }
+      ]
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 32,
+    "ts": 1786669285.61867
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "",
+    "tool_name": "propose_annotation",
+    "tool_input": {
+      "frame_id": "frame_012",
+      "detection": {
+        "class": "car",
+        "bbox": [
+          180.0,
+          150.0,
+          281.0,
+          211.0
+        ],
+        "confidence": 0.81
+      }
+    },
+    "result": {
+      "status": "committed",
+      "frame_id": "frame_012",
+      "annotation_id": "ann_abace3ec"
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 33,
+    "ts": 1786669287.408532
+  },
+  {
+    "type": "tool_call",
+    "reasoning": "All 12 frames are resolved.",
+    "tool_name": "mark_batch_complete",
+    "tool_input": {},
+    "result": {
+      "status": "complete",
+      "frames_annotated": 10,
+      "frames_flagged": 3,
+      "frames_total": 12
+    },
+    "is_error": false,
+    "retried": false,
+    "escalated": false,
+    "escalation_reason": null,
+    "step": 34,
+    "ts": 1786669288.9464161
+  }
+]
